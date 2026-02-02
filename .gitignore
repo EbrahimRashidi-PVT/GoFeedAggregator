@@ -1,0 +1,18 @@
+# Binaries
+rssagg
+*.exe
+*.test
+*.out
+
+# Environment variables
+.env
+
+# Dependencies
+vendor/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
